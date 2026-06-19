@@ -1,0 +1,16 @@
+{
+  "name": "smart-visitor-entry-system",
+  "version": "1.0.0",
+  "description": "Backend server for Smart Visitor Entry System — logs entry timestamps from Arduino hardware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "serialport": "^12.0.0"
+  }
+}
